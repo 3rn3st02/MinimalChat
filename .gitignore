@@ -1,0 +1,21 @@
+# Android / IntelliJ
+*.iml
+.gradle
+/local.properties
+/.idea
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+.DS_Store
+
+# Builds (SIEMPRE ignorar)
+build/
+.externalNativeBuild
+.cxx
+
+# Quitamos /captures porque tú sí quieres subir evidencias
+# /captures
+
+#Asegurar que evidencias SI se incluyan
+!docs/evidencias/**/screenshots/
